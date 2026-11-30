@@ -1,0 +1,4 @@
+﻿Tag Number,Building,Location,Serial Number,Agent Type,Size,Manufacture Year,Last Monthly,Last Annual,Last 6-Year,Last Hydro
+FE-101,Main Warehouse,"Loading Dock A, Bay 2",SN-2020-8841,abc_dry_chem,10 lb,2020,2026-11-01,2026-06-15,2026-06-15,
+FE-102,Main Warehouse,Server Room East,SN-2022-4410,co2,15 lb,2022,2026-11-01,2026-06-15,,
+FE-103,Main Warehouse,Kitchen Corridor,SN-2024-1192,class_k,6 L,2024,2026-11-01,2026-06-15,,

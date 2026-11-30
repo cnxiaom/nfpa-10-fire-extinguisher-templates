@@ -1,0 +1,100 @@
+{
+  "standard": "NFPA 10 (2022) & OSHA 29 CFR 1910.157",
+  "source": "https://firetaglog.com/nfpa-10-hydrostatic-test-calculator/",
+  "disclaimer": "Reference dataset only. Verify adopted local edition and Authority Having Jurisdiction (AHJ) requirements.",
+  "agent_types": [
+    {
+      "id": "abc_dry_chem",
+      "label": "ABC Dry Chemical (Stored-Pressure, Mild Steel / Alum / Brass)",
+      "six_year_internal_years": 6,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 12,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) 7.3.6 & Table 8.3.1"
+    },
+    {
+      "id": "bc_dry_chem",
+      "label": "BC Dry Chemical (Stored-Pressure, Mild Steel / Alum / Brass)",
+      "six_year_internal_years": 6,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 12,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) 7.3.6 & Table 8.3.1"
+    },
+    {
+      "id": "dry_chem_stainless",
+      "label": "Dry Chemical — Stainless-Steel Shell (Stored-Pressure)",
+      "six_year_internal_years": null,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 8.3.1 & OSHA 1910.157 Table L-1"
+    },
+    {
+      "id": "dry_chem_nonrechargeable",
+      "label": "Nonrechargeable / Disposable Dry Chemical (12-yr Retire)",
+      "six_year_internal_years": null,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": null,
+      "mandatory_retirement_years": 12,
+      "retire_only": true,
+      "citation": "NFPA 10 (2022) 7.3.6.2 & OSHA 1910.157(e)(4)"
+    },
+    {
+      "id": "cartridge_dry_chem",
+      "label": "Cartridge-Operated Dry Chemical (Annual Internal Exam)",
+      "six_year_internal_years": null,
+      "annual_internal_exam": true,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 12,
+      "stainless_hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 7.3.3.1 & Table 8.3.1"
+    },
+    {
+      "id": "clean_agent",
+      "label": "Clean Agent (Halotron / FE-36, Rechargeable)",
+      "six_year_internal_years": 6,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 12,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) 7.3.6 & Table 8.3.1"
+    },
+    {
+      "id": "co2",
+      "label": "Carbon Dioxide (CO2)",
+      "six_year_internal_years": null,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 8.3.1 & OSHA 1910.157 Table L-1"
+    },
+    {
+      "id": "water",
+      "label": "Pressurized Water / Water Mist",
+      "six_year_internal_years": null,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 8.3.1"
+    },
+    {
+      "id": "class_k",
+      "label": "Class K Wet Chemical (Kitchen)",
+      "six_year_internal_years": null,
+      "agent_replace_years": null,
+      "hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 8.3.1"
+    },
+    {
+      "id": "foam",
+      "label": "Foam (AFFF / FFFP / SFFF)",
+      "six_year_internal_years": null,
+      "agent_replace_years": 3,
+      "hydrostatic_test_years": 5,
+      "retire_only": false,
+      "citation": "NFPA 10 (2022) Table 7.3.3.1, 7.8.1.3 & Table 8.3.1"
+    }
+  ]
+}
